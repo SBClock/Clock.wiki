@@ -1,6 +1,7 @@
 一．团队
-1.	团队名称：SBClock
-2.	团队成员介绍
+
+1.团队名称：SBClock
+2.团队成员介绍
 队长：201606120041-田仕钊 
 Githut地址：
 https://github.com/tianshizhao/tianshizhao/commits?author=tianshizhao
