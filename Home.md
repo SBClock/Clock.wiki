@@ -25,7 +25,7 @@ https://github.com/aHPanG0722
 
 队员：2001606120035-钟金晖
 Githut地址：https://github.com/zhong666/test
-![](https://github.com/tianshizhao/tianshizhao/blob/master/1/4.jpg)
+![](https://github.com/tianshizhao/tianshizhao/blob/master/1/4..jpg)
  
 
 队员：201606120029-刘杰
