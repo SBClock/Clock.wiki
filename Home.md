@@ -7,28 +7,34 @@
 队长：201606120041-田仕钊 
 Githut地址：
 https://github.com/tianshizhao/tianshizhao/commits?author=tianshizhao
+![](https://github.com/tianshizhao/tianshizhao/blob/master/1/1.jpg)
  
 
 
 队员：201606120030-周翊涵 
 Githut地址：
 https://github.com/zhouyihanhan
- 
+![](https://github.com/tianshizhao/tianshizhao/blob/master/1/2.jpg)
+
 
 队员：201606120045-张志涛
 Githut地址：
 https://github.com/aHPanG0722
+![](https://github.com/tianshizhao/tianshizhao/blob/master/1/3.jpg)
  
 
 队员：2001606120035-钟金晖
 Githut地址：https://github.com/zhong666/test
+![](https://github.com/tianshizhao/tianshizhao/blob/master/1/4.jpg)
  
 
 队员：201606120029-刘杰
 Githut地址：https://github.com/liujay-winslow
+![](https://github.com/tianshizhao/tianshizhao/blob/master/1/5.jpg)
+
  
 3.团队成员合照
- 
+ ![](https://github.com/tianshizhao/tianshizhao/blob/master/1/6.jpg)
 
 4.团队成员角色
 201606120041-田仕钊  负责开发
